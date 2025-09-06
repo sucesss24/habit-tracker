@@ -1,0 +1,234 @@
+/* ---------------- Global ---------------- */
+body {
+  font-family: 'Times New Roman', serif;
+  background: #ffe6f0; /* light pink */
+  margin: 0;
+  padding: 0;
+  color: black; /* default font color black */
+}
+
+.app {
+  text-align: center;
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* ---------------- Motivational Quote ---------------- */
+.motivational-quote {
+  padding: 20px;
+  margin-bottom: 25px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  color: black;
+  background: linear-gradient(135deg, #ff7eb9 0%, #ff65a3 100%);
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.motivational-quote:hover {
+  transform: scale(1.05);
+}
+
+/* ---------------- Habit Form ---------------- */
+.habit-form {
+  margin: 20px 0;
+}
+
+.habit-form input {
+  padding: 10px;
+  width: 220px;
+  border-radius: 8px;
+  border: 1px solid #ff7eb9;
+  outline: none;
+  transition: all 0.3s ease;
+  font-family: 'Times New Roman', serif;
+  color: black;
+}
+
+.habit-form input:focus {
+  border-color: #ff65a3;
+  box-shadow: 0 0 5px #ff65a3;
+}
+
+.habit-form button {
+  padding: 10px 15px;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  background-color: #ff65a3;
+  color: black;
+  font-weight: bold;
+  font-family: 'Times New Roman', serif;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.habit-form button:hover {
+  background-color: #ff4d8c;
+  transform: translateY(-2px);
+}
+
+/* ---------------- Habit List ---------------- */
+.habit-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.habit-card {
+  background: #fff0f5; /* pale pink */
+  border-radius: 15px;
+  padding: 20px;
+  width: 260px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  font-family: 'Times New Roman', serif;
+  color: black;
+}
+
+.habit-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.habit-card h2 {
+  margin: 0 0 10px 0;
+  font-size: 18px;
+  color: black;
+}
+
+.habit-card button {
+  margin: 10px 0;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ff7eb9;
+  color: black;
+  cursor: pointer;
+  font-family: 'Times New Roman', serif;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.habit-card button:hover {
+  background-color: #ff4d8c;
+  transform: translateY(-2px);
+}
+
+/* ---------------- Calendar ---------------- */
+.calendar {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+}
+
+.day {
+  padding: 6px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  font-size: 12px;
+  text-align: center;
+  line-height: 38px;
+  transition: transform 0.2s ease;
+  font-family: 'Times New Roman', serif;
+  color: black;
+}
+
+.day:hover {
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+.done {
+  background: #ff4d8c;
+  color: white;
+  font-weight: bold;
+}
+
+.missed {
+  background: #ffd6e8;
+}
+
+/* ---------------- Streak Highlight ---------------- */
+.streak {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  color: black;
+  font-family: 'Times New Roman', serif;
+}
+
+/* ---------------- Responsive ---------------- */
+@media screen and (max-width: 600px) {
+  .habit-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .habit-card {
+    width: 90%;
+  }
+
+  .habit-form input {
+    width: 70%;
+    margin-bottom: 10px;
+  }
+
+  .habit-form button {
+    width: 50%;
+  }
+}
+
+/* ---------------- Intro Page ---------------- */
+.intro-page {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  padding: 20px;
+  color: black;
+  background: linear-gradient(135deg, #ff7eb9, #ff65a3);
+  font-family: 'Times New Roman', serif;
+}
+
+.intro-page h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  animation: fadeIn 1s ease forwards;
+  color: black;
+}
+
+.intro-quote {
+  font-size: 22px;
+  margin-bottom: 40px;
+  font-style: italic;
+  animation: fadeIn 1.5s ease forwards;
+  color: black;
+}
+
+.start-btn {
+  padding: 12px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  background-color: #ff4d8c;
+  color: black;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.start-btn:hover {
+  background-color: #ff3399;
+  transform: scale(1.05);
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
